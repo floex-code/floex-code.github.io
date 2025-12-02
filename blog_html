@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - My Blog</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>My Blog</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle">Toggle Theme</button>
+  </header>
+
+  <main>
+    <h2>Blog Posts</h2>
+
+    <section class="posts">
+      <article class="post">
+        <img src="assets/images/sample.jpg" alt="Post Image">
+        <h3><a href="posts/post1.html">My First Blog Post</a></h3>
+        <p>Short preview of the blog post...</p>
+      </article>
+
+      <article class="post">
+        <img src="assets/images/sample2.jpg" alt="Post Image">
+        <h3><a href="posts/post2.html">Another Topic</a></h3>
+        <p>Summary of the blog post...</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 My Blog</p>
+  </footer>
+</body>
+</html>

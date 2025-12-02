@@ -1,0 +1,71 @@
+<!DOCTYPE html>   <!-- Declares this is an HTML5 document -->
+<html lang="en"> <!-- Sets the language of the page -->
+
+<head> <!-- The head contains metadata and links -->
+    <meta charset="UTF-8"> <!-- Ensures proper character encoding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes site mobile-friendly -->
+    <title>My Blog</title> <!-- Title shown in the browser tab -->
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="assets/css/styles.css"> <!-- Connects the page to the stylesheet -->
+</head>
+
+<body> <!-- All visible content goes in the body -->
+
+    <!-- ========================= -->
+    <!-- HEADER + NAVIGATION BAR   -->
+    <!-- ========================= -->
+    <header> <!-- Top section of the page -->
+        <h1>Flöx_Blog</h1> <!-- Main title -->
+        <nav> <!-- Navigation bar -->
+            <ul> <!-- List of navigation links -->
+                <li><a href="index.html">Home</a></li> <!-- Link to homepage -->
+                <li><a href="blog.html">Blog</a></li> <!-- Link to blog overview -->
+                <li><a href="about.html">About</a></li> <!-- Link to about page -->
+                <li><a href="contact.html">Contact</a></li> <!-- Link to contact page -->
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ========================= -->
+    <!-- MAIN CONTENT AREA         -->
+    <!-- ========================= -->
+    <main> <!-- Central page content -->
+
+        <!-- INTRO SECTION -->
+        <section class="intro"> <!-- Introductory section -->
+            <h2>Welcome to My Blog</h2> <!-- Section title -->
+            <p>This is a clean and simple blog template built with pure HTML, CSS, and JavaScript.
+               The main language of this blog will be english, there will also be parts in other languages. </p> <!-- Description text -->
+        </section>
+
+        <!-- BLOG POST PREVIEW SECTION -->
+        <section class="posts"> <!-- Contains previews of blog posts -->
+
+            <article class="post"> <!-- Single blog preview box -->
+                <img src="assets/images/sample.jpg" alt="Post Image"> <!-- Preview image -->
+                <h3><a href="posts/post1.html">My First Blog Post</a></h3> <!-- Title linking to full post -->
+                <p>This is a short preview of the first blog post. Click to read more.</p> <!-- Brief summary -->
+            </article>
+
+            <article class="post"> <!-- Duplicate structure for more posts -->
+                <img src="assets/images/sample2.jpg" alt="Post Image"> <!-- Preview image -->
+                <h3><a href="posts/post2.html">Another Interesting Topic</a></h3> <!-- Post title -->
+                <p>Another short preview text for a different blog post.</p> <!-- Summary -->
+            </article>
+
+        </section>
+    </main>
+
+    <!-- ========================= -->
+    <!-- FOOTER SECTION            -->
+    <!-- ========================= -->
+    <footer> <!-- Footer content -->
+        <p>© 2025 My Blog. All rights reserved.</p> <!-- Simple copyright -->
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="assets/js/script.js"></script> <!-- Load custom JS -->
+</body>
+
+</html>
